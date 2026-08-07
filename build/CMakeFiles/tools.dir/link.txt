@@ -1,0 +1,1 @@
+/usr/bin/g++ -fPIC -g -Wl,--dependency-file=CMakeFiles/tools.dir/link.d -shared -Wl,-soname,libtools.so -o /home/cirno/projects/whaleMkt/lib/libtools.so CMakeFiles/tools.dir/src/lib/mylib/color.cpp.o CMakeFiles/tools.dir/src/lib/mylib/user.cpp.o

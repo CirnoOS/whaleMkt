@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/color.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/color.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/color.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/color.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/user.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/user.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/user.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/user.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/admin.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/admin.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/admin.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/admin.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/globals.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/globals.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/globals.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/globals.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/buyer.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/buyer.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/buyer.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/buyer.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/seller.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/seller.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/seller.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/seller.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++ -Dmylib_EXPORTS -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -fPIC -o CMakeFiles/mylib.dir/src/lib/mylib/goods.cpp.o -c /home/cirno/projects/whaleMkt/src/lib/mylib/goods.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/lib/mylib/goods.cpp",
+  "output": "CMakeFiles/mylib.dir/src/lib/mylib/goods.cpp.o"
+},
+{
+  "directory": "/home/cirno/projects/whaleMkt/build",
+  "command": "/usr/bin/g++  -I/home/cirno/projects/whaleMkt/include -g -std=gnu++17 -o CMakeFiles/main.dir/src/app/main.cpp.o -c /home/cirno/projects/whaleMkt/src/app/main.cpp",
+  "file": "/home/cirno/projects/whaleMkt/src/app/main.cpp",
+  "output": "CMakeFiles/main.dir/src/app/main.cpp.o"
+}
+]

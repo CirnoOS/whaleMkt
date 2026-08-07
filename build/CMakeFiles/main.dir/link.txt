@@ -1,0 +1,1 @@
+/usr/bin/g++ -g -Wl,--dependency-file=CMakeFiles/main.dir/link.d CMakeFiles/main.dir/src/app/main.cpp.o -o /home/cirno/projects/whaleMkt/bin/main  -Wl,-rpath,/home/cirno/projects/whaleMkt/lib /home/cirno/projects/whaleMkt/lib/libmylib.so
