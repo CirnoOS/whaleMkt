@@ -27,7 +27,7 @@ CMakeLists.txt.user*
 CMakeUserPresets.json
 
 # --- Compiler output ---
-lib/
+/lib/
 *.o
 *.obj
 *.exe
